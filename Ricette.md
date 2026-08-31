@@ -1,4 +1,8 @@
-#Ricette di Francesca
+# Ricette di Francesca
+
+Questo archivio contiene tutte le ricette preferite di Francesca!
+
+## Indice delle ricette
 
 * Spaghetti aglio, olio e peperoncino
 * Risotto ai funghi
